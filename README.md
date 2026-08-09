@@ -10,12 +10,12 @@ logistics tooling, and e-commerce systems.
 
 ## What I do
 
-- **Solution architecture** — designing scalable, maintainable platforms that map to
+- **Solution architecture** _ designing scalable, maintainable platforms that map to
   real business and product goals
-- **ERP / CRM platforms** — business-process systems with modern tooling
-- **SaaS product engineering** — subscription platforms, dashboards, and AI-assisted
+- **ERP / CRM platforms** _ business-process systems with modern tooling
+- **SaaS product engineering** _ subscription platforms, dashboards, and AI-assisted
   workflows
-- **E-commerce & integrations** — storefronts, payments, and ecosystem integrations
+- **E-commerce & integrations** _ storefronts, payments, and ecosystem integrations
 
 ## Featured repositories
 
